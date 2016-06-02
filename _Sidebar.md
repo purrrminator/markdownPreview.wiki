@@ -1,4 +1,4 @@
-custom sidebar
+sidebar is same for all pages
 
 # header
 
