@@ -4,6 +4,11 @@ Mobile Messaging SDK is designed and developed to easily enable push notificatio
 ## Getting Started
 - [Quick start guide](http://link)
 - [APNs Certificate guide](http://link)
+- [Example application](http://link)
 
 ## Features
-- [API Documentation](http://link)
+- [Delivery reports](http://link)
+- [Seen status](http://link)
+- [Message fetching](http://link)
+- [Custom payloads](http://link)
+- [Custom registration attributes](http://link) _(these are what we call Placeholders, but IMHO should be named properly for the public)_
