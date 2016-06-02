@@ -1,1 +1,1 @@
-Custom footer
+footer is same for all pages
