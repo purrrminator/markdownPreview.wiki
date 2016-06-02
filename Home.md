@@ -10,5 +10,4 @@ Mobile Messaging SDK is designed and developed to easily enable push notificatio
 - [Delivery reports](http://link)
 - [Seen status](http://link)
 - [Message fetching](http://link)
-
-etc
+- etc...
